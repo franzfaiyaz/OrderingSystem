@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">StaAnaNUOrderingSystem</string>
+    <string name="nu_ordering_system">NU Ordering System</string>
+    <string name="nu_logo">NU Logo</string>
+    <string name="welcome_please_login_to_continue">Welcome! Please login to continue.</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">LOGIN</string>
+</resources>
