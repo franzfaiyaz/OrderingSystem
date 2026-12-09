@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">StaAnaNUOrderingSystem</string>
+    <string name="nu_ordering_system">NU Ordering System</string>
+    <string name="nu_logo">NU Logo</string>
+    <string name="welcome_please_login_to_continue">Welcome! Please login to continue.</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">LOGIN</string>
+    <string name="dont_have_an_account_register">Don\'t have an account? Register</string>
+    <string name="student_registration">Student Registration</string>
+    <string name="create_your_account">Create your student account</string>
+    <string name="full_name">Full Name</string>
+    <string name="address">Address</string>
+    <string name="email_address">Email Address</string>
+    <string name="contact_number">Contact Number</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register">REGISTER</string>
+    <string name="profile_confirmation">Profile Confirmation</string>
+    <string name="confirm_details_subtitle">Please review and confirm your details</string>
+    <string name="confirm">CONFIRM</string>
+    <string name="registration_complete">Registration Complete!</string>
+    <string name="share_summary">Share Summary</string>
+    <string name="home">HOME</string>
+    <string name="back">Back</string>
+    <string name="success_icon">Success Icon</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="forgot_password_subtitle">Enter your registered email address to reset your password</string>
+    <string name="reset_password">RESET PASSWORD</string>
+</resources>
